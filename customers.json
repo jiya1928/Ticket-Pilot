@@ -1,0 +1,19 @@
+{
+  "rahul@gmail.com": {
+    "name": "Rahul Sharma",
+    "plan": "Pro",
+    "tickets": 2,
+    "orders": [
+      "A123",
+      "B201"
+    ]
+  },
+  "priya@gmail.com": {
+    "name": "Priya Singh",
+    "plan": "Free",
+    "tickets": 5,
+    "orders": [
+      "A125"
+    ]
+  }
+}

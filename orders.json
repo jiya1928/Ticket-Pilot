@@ -1,0 +1,27 @@
+{
+  "A123": {
+    "status": "Shipped",
+    "item": "Wireless Mouse",
+    "eta": "Dec 10"
+  },
+  "A124": {
+    "status": "Processing",
+    "item": "Keyboard",
+    "eta": "Dec 12"
+  },
+  "A125": {
+    "status": "Delivered",
+    "item": "Monitor",
+    "eta": "Dec 5"
+  },
+  "A126": {
+    "status": "Cancelled",
+    "item": "Headphones",
+    "eta": "N/A"
+  },
+  "B201": {
+    "status": "Out for delivery",
+    "item": "Laptop Stand",
+    "eta": "Today"
+  }
+}
