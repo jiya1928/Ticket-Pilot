@@ -1,0 +1,5 @@
+BILLING POLICY - TicketPilot
+1. Double charge: Extra charge is auto-refunded in 3-5 business days after verification.
+2. Invoice is available only for Delivered orders.
+3. Payment is charged once at order time, not at shipping time.
+4. For invoice, customer must provide order ID and email.

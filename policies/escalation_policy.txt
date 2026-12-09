@@ -1,0 +1,6 @@
+ESCALATION POLICY - TicketPilot
+1. Escalate to human if ticket is confusing, abusive, or unclear.
+2. Escalate if customer is not found or order is not found and user insists.
+3. Escalate if refund amount is disputed or customer asks for manager.
+4. Escalate if same issue repeated more than 2 times.
+5. Human support replies within 24 hours.

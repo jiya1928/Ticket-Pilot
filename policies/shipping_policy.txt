@@ -1,0 +1,6 @@
+SHIPPING POLICY - TicketPilot
+1. Standard delivery takes 3-5 business days.
+2. Pro users get priority shipping, delivery in 1-2 business days.
+3. Out for delivery means order will arrive Today.
+4. If order is Shipped for more than 7 days and not delivered, escalate to human.
+5. Delivery ETA shown in order status is final.
