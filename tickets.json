@@ -1,0 +1,16 @@
+[
+  {
+    "id": "T101",
+    "email": "rahul@gmail.com",
+    "issue": "Order A123 has not arrived yet; user is Pro and needs it urgently.",
+    "priority": "urgent",
+    "status": "open"
+  },
+  {
+    "id": "T102",
+    "email": "rahul@gmail.com",
+    "issue": "Order B201 is reported as late; user is Pro and needs it urgently.",
+    "priority": "urgent",
+    "status": "open"
+  }
+]
